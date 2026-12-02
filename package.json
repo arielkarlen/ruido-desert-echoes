@@ -9,6 +9,7 @@
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "presskit": "node --experimental-strip-types scripts/generate-presskit.mjs",
+    "rider": "node --experimental-strip-types scripts/generate-rider.mjs",
     "lint": "eslint .",
     "format": "prettier --write ."
   },
