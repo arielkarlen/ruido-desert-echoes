@@ -33,8 +33,8 @@ export const press: PressItem[] = [
     category: "entrevista",
   },
   {
-    outlet: "Metalcry",
-    country: "Argentina",
+    outlet: "MetalCry",
+    country: "España",
     url: "https://www.youtube.com/watch?v=JSF4xL4hWMk",
     category: "entrevista",
   },
@@ -81,7 +81,7 @@ export const press: PressItem[] = [
     category: "nota",
   },
   {
-    outlet: "Metal Cry",
+    outlet: "MetalCry",
     country: "España",
     url: "https://metalcry.com/los-argentinos-ruido-nos-hacen-saber-el-nombre-y-la-portada-de-su-primer-ep/",
     category: "nota",
@@ -115,5 +115,5 @@ export const press: PressItem[] = [
     country: "Argentina",
     url: "https://www.youtube.com/watch?v=c8TEd-YxeIU",
     category: "entrevista",
-  }
+  },
 ];
