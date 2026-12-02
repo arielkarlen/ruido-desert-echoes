@@ -110,4 +110,10 @@ export const press: PressItem[] = [
     url: "https://triunforock.com.ar/ruido-debuta-con-%C2%A8seis-monedas-para-caronte%C2%A8-identidad-cruda-y-psicodelica/",
     category: "nota",
   },
+  {
+    outlet: "Cultura Pesada mendoza",
+    country: "Argentina",
+    url: "https://www.youtube.com/watch?v=c8TEd-YxeIU",
+    category: "entrevista",
+  }
 ];
