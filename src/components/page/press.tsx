@@ -38,15 +38,17 @@ export default function Press() {
             </button>
           ))}
         </div>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
           {items.map((item) => (
             <article key={item.url} className="press-card">
               <div>
                 <span className="press-tag">{pressCopy.categoryLabels[item.category]}</span>
                 <h3 className="mt-4 font-display text-lg font-black uppercase leading-tight">
-                  {item.outlet}
+                  {item.title ?? item.outlet}
                 </h3>
-                <p className="mt-1 text-xs uppercase text-muted-foreground">{item.country}</p>
+                <p className="mt-2 text-xs uppercase tracking-wide text-muted-foreground">
+                  {item.title ? `${item.outlet} · ${item.country}` : item.country}
+                </p>
               </div>
               <a
                 href={item.url}
