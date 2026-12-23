@@ -144,4 +144,11 @@ export const press: PressItem[] = [
     category: "entrevista",
     title: "R U I D O: Historias, música y stoner",
   },
+  {
+    outlet: "Rock Independente",
+    country: "Brasil",
+    url: "https://www.youtube.com/watch?v=6Xm4XqCQQCI",
+    category: "entrevista",
+    title: "Episódio 319 - Ruido",
+  },
 ];
